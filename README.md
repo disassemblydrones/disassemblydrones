@@ -5,7 +5,7 @@
 
   hi i'm maikol/jax/etc... i'm a jax and uzi fictionkin, doubles may interact only if i do first.
   
-  this is also a spam following account, so like, dni if you're a proshipper ig
+  this is also a spam following account, so like, block me if you're a proshipper or you js don't want me to follow you ig
 
   [check out my main](https://github.com/rodoifo)
 
