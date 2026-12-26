@@ -10,3 +10,4 @@ all art on here by me
 
   [check out my main](https://github.com/rodoifo)
 
+[main strawpage](https://maikol.straw.page)ㅤ [uzi strawpage](https://solverwitch.straw.page)
